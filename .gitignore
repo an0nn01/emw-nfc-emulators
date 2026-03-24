@@ -1,0 +1,9 @@
+*.o
+*.a
+*.so
+build/
+dist/
+.DS_Store
+*.swp
+*.swo
+*~

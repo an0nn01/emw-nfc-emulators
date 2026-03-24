@@ -1,0 +1,10 @@
+App(
+    appid="emv_nfc",
+    name="EMV NFC Emulator",
+    apptype="GUI",
+    entry_point="emv_emulator_app",
+    cdefines=["APP_EMV_NFC"],
+    requires=["gui", "notification", "nfc"],
+    stack_size=2048,
+    order=50,
+)
